@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Farm Produce | Mavuno Farm</title>
+  <link rel="stylesheet" href="mavunostyles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!--Logo and navigation-->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo-link">
+        <img src="Mavuno.svg" alt="Mavuno Farm, go to the home page" class="logo" width="123" height="103">
+      </a>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="produce.html" aria-current="page">Produce</a></li>
+          <li><a href="contact.html">Contact</a></li>
+         <li><a class="btn btn-primary" href="contact.html">Order Now</a></li>
+          <li><button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false">Dark mode</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section container" aria-labelledby="produce-heading">
+      <h1 id="produce-heading" class="section-title">Farm Produce</h1>
+      <p class="section-description">We offer a wide range of fresh and organic farm produce, including fruits, vegetables, and herbs. Our products are grown using sustainable farming practices to ensure the highest quality and taste.</p> 
+    </section>
+
+    <section class="section container" aria-labelledby="table-heading">
+      <h2 id="table-heading" class="section-title">Products and Prices</h2>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">Mavuno Farm produce, availability and prices in Kenya shillings</caption>
+          <thead>
+            <tr><th scope="col">No</th><th scope="col">Product Name</th><th scope="col">Quantity</th><th scope="col">Price (Ksh)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>01</td><th scope="row">Sukuma Wiki</th><td>Bunch</td><td>100</td></tr>
+            <tr><td>02</td><th scope="row">Banana</th><td>Bunch</td><td>2500</td></tr>
+            <tr><td>03</td><th scope="row">Pineapple</th><td>1 Kg</td><td>150</td></tr>
+            <tr><td>04</td><th scope="row">Mango</th><td>1 Kg</td><td>50</td></tr>
+            <tr><td>05</td><th scope="row">Green Peas</th><td>1 Kg</td><td>100</td></tr>
+            <tr><td>06</td><th scope="row">Tomatoes</th><td>1 Kg</td><td>150</td></tr>
+            <tr><td>07</td><th scope="row">Carrots</th><td>1 KG</td><td>200</td></tr>
+            <tr><td>08</td><th scope="row">Spinach</th><td>bunch</td><td>100</td></tr>
+            <tr><td>09</td><th scope="row">Eggs</th><td>A tray</td><td>450</td> </tr>
+            <tr><td>10</td><th scope="row">Onions</th><td>1 Kg</td><td>100</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-action"><a class="btn btn-primary" href="contact.html">Order Now</a></p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Mavuno Farm. All rights reserved.</p>
+    <p>Nairobi, Kenya</p>
+    <p><a href="mailto:info@mavunofarm.com">Contact Us</a></p>
+  </footer>
+</body>
+</html>

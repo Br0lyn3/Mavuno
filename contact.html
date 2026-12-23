@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Place an Order | Mavuno Farm</title>
+  <link rel="stylesheet" href="mavunostyles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!--Logo and navigation-->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo-link">
+        <img src="Mavuno.svg" alt="Mavuno Farm, go to the home page" class="logo" width="123" height="103">
+      </a>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="produce.html">Produce</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+          <li><a class="btn btn-primary" href="contact.html">Order Now</a></li>
+           <li><button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false">Dark mode</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Place An Order (Contact Form Section)-->
+    <section id="order" class="order-section section container" aria-labelledby="order-heading">
+      <h1 class="section-title" id="order-heading">Place An Order</h1>
+      <p class="section-subtitle">Fill out the form below to place your order</p>
+
+      <!-- Error summary (gets focus when the form has problems)-->
+      <div id="errorSummary" class="error-summary" role="group" aria-labelledby="error-heading" tabindex="-1" hidden>
+        <h2 id="error-heading">There are problems</h2>
+        <ul id="errorList"></ul>
+      </div>
+
+      <!-- Success message (announced by screen readers)-->
+      <div id="formAlert" class="status" role="status"></div>
+
+      <form id="orderForm" class="order-form" novalidate>
+        <fieldset>
+          <legend class="sr-only">Your details</legend>
+        <div class="form-group">
+          <label for="fullname">Full name</label>
+          <input type="text" id="fullname" name="fullname" autocomplete="name" placeholder="e.g. Brolyne Wanyama" required aria-describedby="fullname-error">
+          <p class="field-error" id="fullname-error" hidden></p>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="e.g. brolyne@example.com" required aria-describedby="email-error">
+          <p class="field-error" id="email-error" hidden></p>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="e.g. +254 712 345 678" required aria-describedby="phone-error">
+          <p class="field-error" id="phone-error" hidden></p>
+        </div>
+        </fieldset>
+        <fieldset>
+          <legend class="sr-only">Your order</legend>
+        <div class="form-group">
+          <label for="produce">Produce (select)</label>
+          <select id="produce" name="produce" required aria-describedby="produce-error">
+            <option value="">-- Choose fresh produce --</option>
+            <option value="Sukuma Wiki and Spinach">Sukuma Wiki and Spinach</option>
+            <option value="Indigenous Greens Bundle">Indigenous Greens Bundle (Managu, Terere, Sagaa, Kunde)</option>
+            <option value="Wholesale &amp; School Supply">Wholesale &amp; School Supply (Bulk Delivery)</option>
+            <option value="Hass Avocados &amp; Seasonal Fruits">Hass Avocados &amp; Seasonal Fruits</option>
+            <option value="Tomatoes & Onions &amp; Market Supply">Tomatoes &amp; Onions</option>
+            <option value="Eggs &amp; A trag of 30">Eggs</option>
+          </select>
+          <p class="field-error" id="produce-error" hidden></p>
+        </div>
+        <div class="form-group">
+          <label for="quantity">Quantity</label>
+          <input type="text" id="quantity" name="quantity" autocomplete="off" placeholder="e.g. 5 bunches or 2 crates" required aria-describedby="quantity-error">
+          <p class="field-error" id="quantity-error" hidden></p>
+        </div>
+        </fieldset>
+        <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">Submit Order</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Mavuno Farm. All rights reserved.</p>
+    <p>Nairobi, Kenya</p>
+    <p><a href="mailto:info@mavunofarm.com">Contact Us</a></p>
+  </footer>
+
+  <!--Order confirmation overlay-->
+  <dialog id="confirmDialog" class="confirm-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-text">
+    <h2 id="dialog-title">Order received</h2>
+    <p id="dialog-text">Thank you. We will call you to confirm your order.</p>
+    <button type="button" class="btn btn-secondary" id="dialog-close">Close</button>
+  </dialog>
+</body>
+</html>
